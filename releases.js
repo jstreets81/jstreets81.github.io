@@ -8,14 +8,23 @@
    ============================================================ */
 
 window.LATEST = {
-  title: "Little Things",
+  title: "Mi Ruina",
   label: "New single · 2026",
-  cover: "assets/covers/little-things-640.jpg",
-  spotify: "https://open.spotify.com/album/2u1wshcxs4dTkRUm24MWrJ",
-  embed: "https://open.spotify.com/embed/album/2u1wshcxs4dTkRUm24MWrJ?utm_source=generator&theme=0"
+  cover: "assets/covers/mi-ruina-640.jpg",
+  spotify: "https://open.spotify.com/album/4TZQ7Ee8em6nozCMxdzWA9",
+  embed: "https://open.spotify.com/embed/album/4TZQ7Ee8em6nozCMxdzWA9?utm_source=generator&theme=0"
 };
 
 window.RELEASES = [
+  {
+    "slug": "mi-ruina",
+    "title": "Mi Ruina",
+    "type": "single",
+    "year": 2026,
+    "tracks": 1,
+    "spotify": "https://open.spotify.com/album/4TZQ7Ee8em6nozCMxdzWA9",
+    "cover": "assets/covers/mi-ruina.jpg"
+  },
   {
     "slug": "little-things",
     "title": "Little Things",
