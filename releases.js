@@ -8,14 +8,23 @@
    ============================================================ */
 
 window.LATEST = {
-  title: "Mi Ruina",
-  label: "New single · 2026",
-  cover: "assets/covers/mi-ruina-640.jpg",
-  spotify: "https://open.spotify.com/album/4TZQ7Ee8em6nozCMxdzWA9",
-  embed: "https://open.spotify.com/embed/album/4TZQ7Ee8em6nozCMxdzWA9?utm_source=generator&theme=0"
+  title: "Tiny Merry Mess",
+  label: "New Christmas album · 2026",
+  cover: "assets/covers/tiny-merry-mess-640.jpg",
+  spotify: "https://open.spotify.com/album/0i4y05XdHx3YJBU7t61Nar",
+  embed: "https://open.spotify.com/embed/album/0i4y05XdHx3YJBU7t61Nar?utm_source=generator&theme=0"
 };
 
 window.RELEASES = [
+  {
+    "slug": "tiny-merry-mess",
+    "title": "Tiny Merry Mess",
+    "type": "album",
+    "year": 2026,
+    "tracks": 20,
+    "spotify": "https://open.spotify.com/album/0i4y05XdHx3YJBU7t61Nar",
+    "cover": "assets/covers/tiny-merry-mess.jpg"
+  },
   {
     "slug": "mi-ruina",
     "title": "Mi Ruina",
